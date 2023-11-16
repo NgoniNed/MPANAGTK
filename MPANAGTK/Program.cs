@@ -8,6 +8,12 @@ using MPANAGTK.Backend;
 
 namespace MPANAGTK
 {
+    /*
+     * MPANA
+	input and output file referencing should be non OS 	dependent
+	work plan as to how to completely remove need for 	custom fnv file and use USDA supplied files
+        need USDR fnv file srFoodGroups and srFoodDescription
+     */
     class MainClass
     {
         public static void Main(string[] args)
