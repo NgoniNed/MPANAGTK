@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <Project DefaultTargets="Build" ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -7,7 +7,8 @@
     <OutputType>WinExe</OutputType>
     <RootNamespace>MPANAGTK</RootNamespace>
     <AssemblyName>MPANAGTK</AssemblyName>
-    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|anycpu' ">
     <DebugSymbols>true</DebugSymbols>
@@ -54,11 +55,38 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Backend\ReourceFilesManager.cs" />
     <Compile Include="gtk-gui\generated.cs" />
     <Compile Include="MainWindow.cs" />
     <Compile Include="gtk-gui\MainWindow.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Backend\CSVReader.cs" />
+    <Compile Include="CompoundIngredientsDBView.cs" />
+    <Compile Include="FoodDBView.cs" />
+    <Compile Include="RecipeDBView.cs" />
+    <Compile Include="IngredientDBView.cs" />
+    <Compile Include="RecipeIngredientDBView.cs" />
+    <Compile Include="FoodNutritionStruct.cs" />
+    <Compile Include="Backend\CSVReader_FoodDB.cs" />
+    <Compile Include="Backend\CSVReader_RecipeDB.cs" />
+    <Compile Include="RecipeInformationStruct.cs" />
+    <Compile Include="IMPANA.cs" />
+    <Compile Include="Backend\CSVReader_RecipeIngredientDB.cs" />
+    <Compile Include="Backend\CSVReadIngredients.cs" />
+    <Compile Include="Backend\CSVReadCompoundIngredients.cs" />
+    <Compile Include="IMPANAGUI.cs" />
+    <Compile Include="SelectedIngredientsView.cs" />
+    <Compile Include="MPANA_PreviewWindow.cs" />
+    <Compile Include="singleColumnTreeView.cs" />
+    <Compile Include="nutritionColumnTreeView.cs" />
+    <Compile Include="BMI_RViewPoint.cs" />
+    <Compile Include="Backend\CSVFoodDescription.cs" />
+    <Compile Include="Backend\BMI.cs" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <None Include="app.config" />
   </ItemGroup>
   <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
 </Project>
